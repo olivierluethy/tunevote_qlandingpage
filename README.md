@@ -7,7 +7,7 @@
   </p>
   <p>
     <a href="https://v0-tune-vote-landing-page.vercel.app"><img alt="Live demo" src="https://img.shields.io/badge/Live-demo-000000?logo=vercel&logoColor=white"></a>
-    <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
+    <a href="LICENSE"><img alt="License: GPL v3" src="https://img.shields.io/badge/License-GPLv3-blue.svg"></a>
     <img alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white">
     <img alt="React" src="https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black">
     <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white">
@@ -53,7 +53,7 @@ npm start
 
 ## License
 
-Released under the [MIT License](LICENSE) © Olivier Lüthy. You're free to use, modify and distribute this software, including commercially, as long as the copyright notice and license are included.
+Released under the [GNU General Public License v3.0](LICENSE) © Olivier Lüthy. You're free to use, modify and distribute this software, including commercially, as long as any version you distribute is also licensed under the GPLv3 and comes with its source code.
 
 ## Author
 
